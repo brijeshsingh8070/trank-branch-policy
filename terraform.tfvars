@@ -9,4 +9,9 @@ rgs = {
     location   = "Central India"
     managed_by = "Terraform"
   }
+  rgs2 = {
+    name       = "RG-PROD"
+    location   = "Central India"
+    managed_by = "Terraform"
+  }
 }
